@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Project Showcase</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #6a5acd;
+      --secondary: #00c9a7;
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #333333;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #6a5acd, #00c9a7);
+      padding: 30px;
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      background: var(--bg);
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--primary);
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: var(--secondary);
+      border-left: 6px solid var(--secondary);
+      padding-left: 10px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #5548c8;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <h1>SASINDU RANDIKA</h1>
+      <p>Date: <strong>17 / 12 / 2025</strong></p>
+    </header>
+
+    <!-- Personal Details -->
+    <section>
+      <h2>Personal Details</h2>
+      <div class="card">
+        <p><strong>Name:</strong> SASINDU RANDIKA LIYABAARACHCHI</p>
+        <p><strong>Course / Department:</strong> INFORMATION SYSTERMS</p>
+        <p><strong>Institution:</strong>RIGA NORDIC UNIVERSITY</p>
+        <p><strong>Email:</strong> sasindurandika132@email.com</p>
+      </div>
+    </section>
+
+    <!-- Mini Project Overview -->
+    <section>
+      <h2>Mini Project Overview</h2>
+      <div class="card">
+        <p><strong>Project C:</strong> Web Programming Mini Project </p>
+        <p style="margin-top:10px;"> 
+
+This mini project is a web-based application created using HTML, CSS, and JavaScript. It implements SET C tasks such as string manipulation, array operations, form validation, and object handling. The project demonstrates core JavaScript concepts with interactive inputs, dynamic outputs, and a clean, visually appealing interface.
+</p>
+      </div>
+    </section>
+
+  
+
+  
+ 
+
+    <!-- JavaScript Demo Task -->
+    <section>
+      <h2>JavaScript Demonstration</h2>
+      <div class="card">
+        <p>Click the button:</p>
+        <br>
+        <button onclick="showMessage()">Click Me</button>
+        <p id="jsOutput" style="margin-top:15px; font-weight:600;"></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 | Mini Project Webpage</p>
+    </footer>
+
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('jsOutput').innerText = 'THANK YOU';
+    }
+  </script>
+
+</body>
+</html>
